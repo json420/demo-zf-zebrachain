@@ -32,3 +32,7 @@ jobs:
         run: cargo build --verbose
       - name: Run
         run: cargo run
+      - name: Build with slh_dsa feature enabled
+        run: cargo build --verbose --features slh_dsa
+      - name: Run with slh_dsa feature enabled
+        run: cargo run --features slh_dsa
