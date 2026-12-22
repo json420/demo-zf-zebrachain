@@ -10,7 +10,6 @@ tempfile = "3.27.0"
 zf-zebrachain = { git = "https://github.com/zebrafactory/zebrachain.git", branch = "main", version = "0.0.17" }
 
 [features]
-
 slh_dsa = ["zf-zebrachain/slh_dsa"]
 
 # Enable a small amount of optimization in the dev profile.

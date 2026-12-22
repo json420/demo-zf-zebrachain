@@ -6,5 +6,11 @@ over HTTPS using [reqwest](https://crates.io/crates/reqwest).
 To run, clone this repo and then:
 
 ```
-cargo run --release
+cargo run
+```
+
+Or to run with the `slh_dsa` feature enabled:
+
+```
+cargo run --features slh_dsa
 ```
