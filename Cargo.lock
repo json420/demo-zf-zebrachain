@@ -2126,8 +2126,9 @@ dependencies = [
 
 [[package]]
 name = "zf-zebrachain"
-version = "0.0.17"
-source = "git+https://github.com/zebrafactory/zebrachain.git?branch=main#a2ee74a6a4eb4dca9cd82e8ba924d73785e3f8ab"
+version = "0.1.0-rc.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "813798b56e6b608e24a87c8802a117e518b7f132a301c216ab93dd885e846cde"
 dependencies = [
  "argon2",
  "blake2",
